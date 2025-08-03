@@ -1,0 +1,1134 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Electronics",
+      "slug": "electronics"
+    },
+    {
+      "id": 2,
+      "name": "Fashion & Clothing",
+      "slug": "fashion-clothing"
+    },
+    {
+      "id": 3,
+      "name": "Furniture",
+      "slug": "furniture"
+    },
+    {
+      "id": 4,
+      "name": "Sports & Fitness",
+      "slug": "sports-fitness"
+    },
+    {
+      "id": 5,
+      "name": "Home & Garden",
+      "slug": "home-garden"
+    }
+  ],
+  "subCategories": [
+    {
+      "id": 1,
+      "name": "Home Appliances",
+      "slug": "home-appliances",
+      "parentCategoryId": 1
+    },
+    {
+      "id": 2,
+      "name": "Mobile & Computers",
+      "slug": "mobile-computers",
+      "parentCategoryId": 1
+    },
+    {
+      "id": 3,
+      "name": "Men's Clothing",
+      "slug": "mens-clothing",
+      "parentCategoryId": 2
+    },
+    {
+      "id": 4,
+      "name": "Women's Clothing",
+      "slug": "womens-clothing",
+      "parentCategoryId": 2
+    },
+    {
+      "id": 5,
+      "name": "Living Room",
+      "slug": "living-room",
+      "parentCategoryId": 3
+    },
+    {
+      "id": 6,
+      "name": "Bedroom",
+      "slug": "bedroom",
+      "parentCategoryId": 3
+    },
+    {
+      "id": 7,
+      "name": "Fitness Equipment",
+      "slug": "fitness-equipment",
+      "parentCategoryId": 4
+    },
+    {
+      "id": 8,
+      "name": "Sports Gear",
+      "slug": "sports-gear",
+      "parentCategoryId": 4
+    },
+    {
+      "id": 9,
+      "name": "Kitchen",
+      "slug": "kitchen",
+      "parentCategoryId": 5
+    }
+  ],
+  "childCategories": [
+    {
+      "id": 1,
+      "name": "Water Purifier",
+      "slug": "water-purifier",
+      "parentSubCategoryId": 1,
+      "extraFields": [
+        {
+          "name": "purificationTechnology",
+          "label": "Purification Technology",
+          "type": "multi-select",
+          "options": ["RO", "UV", "UF", "Carbon"]
+        },
+        {
+          "name": "capacity",
+          "label": "Capacity (litres)",
+          "type": "single-select",
+          "options": ["5L", "10L", "20L"]
+        },
+        {
+          "name": "color",
+          "label": "Color",
+          "type": "multi-select",
+          "options": ["White", "Black", "Blue", "Silver"]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Smartphone",
+      "slug": "smartphone",
+      "parentSubCategoryId": 2,
+      "extraFields": [
+        {
+          "name": "storage",
+          "label": "Storage",
+          "type": "single-select",
+          "options": ["64GB", "128GB", "256GB", "512GB", "1TB"]
+        },
+        {
+          "name": "color",
+          "label": "Color",
+          "type": "multi-select",
+          "options": ["Black", "White", "Blue", "Red", "Green", "Purple", "Gold"]
+        },
+        {
+          "name": "screenSize",
+          "label": "Screen Size",
+          "type": "single-select",
+          "options": ["5.5\"", "6.1\"", "6.4\"", "6.7\""]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Laptop",
+      "slug": "laptop",
+      "parentSubCategoryId": 2,
+      "extraFields": [
+        {
+          "name": "processor",
+          "label": "Processor",
+          "type": "multi-select",
+          "options": ["Intel i3", "Intel i5", "Intel i7", "AMD Ryzen 5", "AMD Ryzen 7", "Apple M1", "Apple M2"]
+        },
+        {
+          "name": "ram",
+          "label": "RAM",
+          "type": "single-select",
+          "options": ["8GB", "16GB", "32GB"]
+        },
+        {
+          "name": "color",
+          "label": "Color",
+          "type": "multi-select",
+          "options": ["Silver", "Black", "White", "Gold", "Space Gray"]
+        },
+        {
+          "name": "screenSize",
+          "label": "Screen Size",
+          "type": "single-select",
+          "options": ["13\"", "14\"", "15\"", "16\"", "17\""]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "T-Shirt",
+      "slug": "t-shirt",
+      "parentSubCategoryId": 3,
+      "extraFields": [
+        {
+          "name": "size",
+          "label": "Size",
+          "type": "multi-select",
+          "options": ["XS", "S", "M", "L", "XL", "XXL"]
+        },
+        {
+          "name": "color",
+          "label": "Color",
+          "type": "multi-select",
+          "options": ["Black", "White", "Red", "Blue", "Green", "Yellow", "Gray", "Navy"]
+        },
+        {
+          "name": "material",
+          "label": "Material",
+          "type": "multi-select",
+          "options": ["Cotton", "Polyester", "Cotton Blend", "Linen"]
+        },
+        {
+          "name": "fit",
+          "label": "Fit",
+          "type": "single-select",
+          "options": ["Slim Fit", "Regular Fit", "Loose Fit", "Oversized"]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Jeans",
+      "slug": "jeans",
+      "parentSubCategoryId": 3,
+      "extraFields": [
+        {
+          "name": "size",
+          "label": "Size",
+          "type": "multi-select",
+          "options": ["28", "30", "32", "34", "36", "38", "40"]
+        },
+        {
+          "name": "color",
+          "label": "Color",
+          "type": "multi-select",
+          "options": ["Blue", "Black", "Gray", "White", "Light Blue", "Dark Blue"]
+        },
+        {
+          "name": "fit",
+          "label": "Fit",
+          "type": "single-select",
+          "options": ["Skinny", "Slim", "Regular", "Straight", "Bootcut", "Relaxed"]
+        },
+        {
+          "name": "wash",
+          "label": "Wash",
+          "type": "single-select",
+          "options": ["Light Wash", "Medium Wash", "Dark Wash", "Stone Wash", "Acid Wash"]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Dress",
+      "slug": "dress",
+      "parentSubCategoryId": 4,
+      "extraFields": [
+        {
+          "name": "size",
+          "label": "Size",
+          "type": "multi-select",
+          "options": ["XS", "S", "M", "L", "XL", "XXL"]
+        },
+        {
+          "name": "color",
+          "label": "Color",
+          "type": "multi-select",
+          "options": ["Black", "White", "Red", "Blue", "Pink", "Green", "Yellow", "Purple", "Floral", "Striped"]
+        },
+        {
+          "name": "length",
+          "label": "Length",
+          "type": "single-select",
+          "options": ["Mini", "Knee Length", "Midi", "Maxi"]
+        },
+        {
+          "name": "occasion",
+          "label": "Occasion",
+          "type": "single-select",
+          "options": ["Casual", "Formal", "Party", "Wedding", "Office"]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Sofa",
+      "slug": "sofa",
+      "parentSubCategoryId": 5,
+      "extraFields": [
+        {
+          "name": "material",
+          "label": "Material",
+          "type": "multi-select",
+          "options": ["Leather", "Fabric", "Wood", "Velvet", "Microfiber"]
+        },
+        {
+          "name": "seats",
+          "label": "Number of Seats",
+          "type": "single-select",
+          "options": ["2", "3", "5", "6"]
+        },
+        {
+          "name": "color",
+          "label": "Color",
+          "type": "multi-select",
+          "options": ["Black", "Brown", "White", "Gray", "Beige", "Blue", "Green", "Red"]
+        },
+        {
+          "name": "size",
+          "label": "Size",
+          "type": "single-select",
+          "options": ["Small", "Medium", "Large", "Extra Large"]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Bed",
+      "slug": "bed",
+      "parentSubCategoryId": 6,
+      "extraFields": [
+        {
+          "name": "size",
+          "label": "Size",
+          "type": "single-select",
+          "options": ["Single", "Double", "Queen", "King"]
+        },
+        {
+          "name": "material",
+          "label": "Material",
+          "type": "multi-select",
+          "options": ["Wood", "Metal", "Upholstered", "Leather"]
+        },
+        {
+          "name": "color",
+          "label": "Color",
+          "type": "multi-select",
+          "options": ["Brown", "White", "Black", "Natural Wood", "Gray", "Walnut"]
+        },
+        {
+          "name": "style",
+          "label": "Style",
+          "type": "single-select",
+          "options": ["Modern", "Traditional", "Contemporary", "Rustic", "Minimalist"]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Treadmill",
+      "slug": "treadmill",
+      "parentSubCategoryId": 7,
+      "extraFields": [
+        {
+          "name": "motorPower",
+          "label": "Motor Power",
+          "type": "single-select",
+          "options": ["1.5 HP", "2.0 HP", "2.5 HP", "3.0 HP", "4.0 HP"]
+        },
+        {
+          "name": "size",
+          "label": "Size",
+          "type": "single-select",
+          "options": ["Compact", "Standard", "Large", "Commercial"]
+        },
+        {
+          "name": "color",
+          "label": "Color",
+          "type": "multi-select",
+          "options": ["Black", "Silver", "White", "Red", "Blue"]
+        },
+        {
+          "name": "foldable",
+          "label": "Foldable",
+          "type": "single-select",
+          "options": ["Yes", "No"]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Football",
+      "slug": "football",
+      "parentSubCategoryId": 8,
+      "extraFields": [
+        {
+          "name": "size",
+          "label": "Size",
+          "type": "single-select",
+          "options": ["Size 3", "Size 4", "Size 5"]
+        },
+        {
+          "name": "color",
+          "label": "Color",
+          "type": "multi-select",
+          "options": ["White", "Black", "Red", "Blue", "Yellow", "Green", "Orange"]
+        },
+        {
+          "name": "material",
+          "label": "Material",
+          "type": "single-select",
+          "options": ["Leather", "Synthetic", "PVC", "Rubber"]
+        },
+        {
+          "name": "type",
+          "label": "Type",
+          "type": "single-select",
+          "options": ["Training", "Match", "Indoor", "Beach"]
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Cookware Set",
+      "slug": "cookware-set",
+      "parentSubCategoryId": 9,
+      "extraFields": [
+        {
+          "name": "material",
+          "label": "Material",
+          "type": "multi-select",
+          "options": ["Stainless Steel", "Non-stick", "Cast Iron", "Aluminum", "Copper", "Ceramic"]
+        },
+        {
+          "name": "pieces",
+          "label": "Number of Pieces",
+          "type": "single-select",
+          "options": ["3 Pieces", "5 Pieces", "7 Pieces", "10 Pieces", "12 Pieces"]
+        },
+        {
+          "name": "color",
+          "label": "Color",
+          "type": "multi-select",
+          "options": ["Silver", "Black", "Red", "Blue", "Copper", "Gold"]
+        },
+        {
+          "name": "size",
+          "label": "Size",
+          "type": "single-select",
+          "options": ["Small", "Medium", "Large", "Extra Large"]
+        }
+      ]
+    }
+  ],
+  "brands": [
+    {
+      "id": 1,
+      "name": "Kent",
+      "slug": "kent"
+    },
+    {
+      "id": 2,
+      "name": "Aquaguard",
+      "slug": "aquaguard"
+    },
+    {
+      "id": 3,
+      "name": "Pureit",
+      "slug": "pureit"
+    },
+    {
+      "id": 4,
+      "name": "Livpure",
+      "slug": "livpure"
+    },
+    {
+      "id": 5,
+      "name": "Blue Star",
+      "slug": "blue-star"
+    },
+    {
+      "id": 6,
+      "name": "Eureka Forbes",
+      "slug": "eureka-forbes"
+    },
+    {
+      "id": 7,
+      "name": "Havells",
+      "slug": "havells"
+    },
+    {
+      "id": 8,
+      "name": "Apple",
+      "slug": "apple"
+    },
+    {
+      "id": 9,
+      "name": "Samsung",
+      "slug": "samsung"
+    },
+    {
+      "id": 10,
+      "name": "OnePlus",
+      "slug": "oneplus"
+    },
+    {
+      "id": 11,
+      "name": "Xiaomi",
+      "slug": "xiaomi"
+    },
+    {
+      "id": 12,
+      "name": "Google",
+      "slug": "google"
+    },
+    {
+      "id": 13,
+      "name": "Oppo",
+      "slug": "oppo"
+    },
+    {
+      "id": 14,
+      "name": "Vivo",
+      "slug": "vivo"
+    },
+    {
+      "id": 15,
+      "name": "Dell",
+      "slug": "dell"
+    },
+    {
+      "id": 16,
+      "name": "HP",
+      "slug": "hp"
+    },
+    {
+      "id": 17,
+      "name": "Lenovo",
+      "slug": "lenovo"
+    },
+    {
+      "id": 18,
+      "name": "Asus",
+      "slug": "asus"
+    },
+    {
+      "id": 19,
+      "name": "Acer",
+      "slug": "acer"
+    },
+    {
+      "id": 20,
+      "name": "MSI",
+      "slug": "msi"
+    },
+    {
+      "id": 21,
+      "name": "Nike",
+      "slug": "nike"
+    },
+    {
+      "id": 22,
+      "name": "Adidas",
+      "slug": "adidas"
+    },
+    {
+      "id": 23,
+      "name": "Puma",
+      "slug": "puma"
+    },
+    {
+      "id": 24,
+      "name": "H&M",
+      "slug": "hm"
+    },
+    {
+      "id": 25,
+      "name": "Zara",
+      "slug": "zara"
+    },
+    {
+      "id": 26,
+      "name": "Uniqlo",
+      "slug": "uniqlo"
+    },
+    {
+      "id": 27,
+      "name": "Levi's",
+      "slug": "levis"
+    },
+    {
+      "id": 28,
+      "name": "Wrangler",
+      "slug": "wrangler"
+    },
+    {
+      "id": 29,
+      "name": "Lee",
+      "slug": "lee"
+    },
+    {
+      "id": 30,
+      "name": "Diesel",
+      "slug": "diesel"
+    },
+    {
+      "id": 31,
+      "name": "Calvin Klein",
+      "slug": "calvin-klein"
+    },
+    {
+      "id": 32,
+      "name": "Tommy Hilfiger",
+      "slug": "tommy-hilfiger"
+    },
+    {
+      "id": 33,
+      "name": "Pepe Jeans",
+      "slug": "pepe-jeans"
+    },
+    {
+      "id": 34,
+      "name": "Forever 21",
+      "slug": "forever-21"
+    },
+    {
+      "id": 35,
+      "name": "Mango",
+      "slug": "mango"
+    },
+    {
+      "id": 36,
+      "name": "Vero Moda",
+      "slug": "vero-moda"
+    },
+    {
+      "id": 37,
+      "name": "Only",
+      "slug": "only"
+    },
+    {
+      "id": 38,
+      "name": "AND",
+      "slug": "and"
+    },
+    {
+      "id": 39,
+      "name": "IKEA",
+      "slug": "ikea"
+    },
+    {
+      "id": 40,
+      "name": "Ashley",
+      "slug": "ashley"
+    },
+    {
+      "id": 41,
+      "name": "La-Z-Boy",
+      "slug": "la-z-boy"
+    },
+    {
+      "id": 42,
+      "name": "West Elm",
+      "slug": "west-elm"
+    },
+    {
+      "id": 43,
+      "name": "Pottery Barn",
+      "slug": "pottery-barn"
+    },
+    {
+      "id": 44,
+      "name": "Wayfair",
+      "slug": "wayfair"
+    },
+    {
+      "id": 45,
+      "name": "Urban Ladder",
+      "slug": "urban-ladder"
+    },
+    {
+      "id": 46,
+      "name": "Godrej",
+      "slug": "godrej"
+    },
+    {
+      "id": 47,
+      "name": "Nilkamal",
+      "slug": "nilkamal"
+    },
+    {
+      "id": 48,
+      "name": "Pepperfry",
+      "slug": "pepperfry"
+    },
+    {
+      "id": 49,
+      "name": "NordicTrack",
+      "slug": "nordictrack"
+    },
+    {
+      "id": 50,
+      "name": "ProForm",
+      "slug": "proform"
+    },
+    {
+      "id": 51,
+      "name": "Sole",
+      "slug": "sole"
+    },
+    {
+      "id": 52,
+      "name": "Horizon",
+      "slug": "horizon"
+    },
+    {
+      "id": 53,
+      "name": "LifeSpan",
+      "slug": "lifespan"
+    },
+    {
+      "id": 54,
+      "name": "Bowflex",
+      "slug": "bowflex"
+    },
+    {
+      "id": 55,
+      "name": "Precor",
+      "slug": "precor"
+    },
+    {
+      "id": 56,
+      "name": "Umbro",
+      "slug": "umbro"
+    },
+    {
+      "id": 57,
+      "name": "Kappa",
+      "slug": "kappa"
+    },
+    {
+      "id": 58,
+      "name": "Spalding",
+      "slug": "spalding"
+    },
+    {
+      "id": 59,
+      "name": "Wilson",
+      "slug": "wilson"
+    },
+    {
+      "id": 60,
+      "name": "Prestige",
+      "slug": "prestige"
+    },
+    {
+      "id": 61,
+      "name": "Hawkins",
+      "slug": "hawkins"
+    },
+    {
+      "id": 62,
+      "name": "Pigeon",
+      "slug": "pigeon"
+    },
+    {
+      "id": 63,
+      "name": "Wonderchef",
+      "slug": "wonderchef"
+    },
+    {
+      "id": 64,
+      "name": "Meyer",
+      "slug": "meyer"
+    },
+    {
+      "id": 65,
+      "name": "Calphalon",
+      "slug": "calphalon"
+    },
+    {
+      "id": 66,
+      "name": "T-fal",
+      "slug": "t-fal"
+    }
+  ],
+  "products": [
+    {
+      "name": "PureIt Classic",
+      "categoryId": 1,
+      "subCategoryId": 1,
+      "childCategoryId": 1,
+      "price": 8500,
+      "brandId": 3,
+      "extraFields": {
+        "purificationTechnology": ["RO", "UV"],
+        "capacity": "10L",
+        "color": ["White"]
+      }
+    },
+    {
+      "name": "Kent Grand",
+      "categoryId": 1,
+      "subCategoryId": 1,
+      "childCategoryId": 1,
+      "price": 15000,
+      "brandId": 1,
+      "extraFields": {
+        "purificationTechnology": ["RO", "Carbon"],
+        "capacity": "20L",
+        "color": ["White", "Blue"]
+      }
+    },
+    {
+      "name": "iPhone 15 Pro",
+      "categoryId": 1,
+      "subCategoryId": 2,
+      "childCategoryId": 2,
+      "price": 134900,
+      "brandId": 8,
+      "extraFields": {
+        "storage": "256GB",
+        "color": ["Black", "White", "Blue"],
+        "screenSize": "6.1\""
+      }
+    },
+    {
+      "name": "Samsung Galaxy S24",
+      "categoryId": 1,
+      "subCategoryId": 2,
+      "childCategoryId": 2,
+      "price": 79999,
+      "brandId": 9,
+      "extraFields": {
+        "storage": "128GB",
+        "color": ["Black", "Purple"],
+        "screenSize": "6.1\""
+      }
+    },
+    {
+      "name": "MacBook Air M2",
+      "categoryId": 1,
+      "subCategoryId": 2,
+      "childCategoryId": 3,
+      "price": 114900,
+      "brandId": 8,
+      "extraFields": {
+        "processor": ["Apple M2"],
+        "ram": "8GB",
+        "color": ["Silver", "Space Gray"],
+        "screenSize": "13\""
+      }
+    },
+    {
+      "name": "Dell XPS 13",
+      "categoryId": 1,
+      "subCategoryId": 2,
+      "childCategoryId": 3,
+      "price": 89990,
+      "brandId": 15,
+      "extraFields": {
+        "processor": ["Intel i7"],
+        "ram": "16GB",
+        "color": ["Silver"],
+        "screenSize": "13\""
+      }
+    },
+    {
+      "name": "Nike Dri-FIT T-Shirt",
+      "categoryId": 2,
+      "subCategoryId": 3,
+      "childCategoryId": 4,
+      "price": 1999,
+      "brandId": 21,
+      "extraFields": {
+        "size": ["M", "L", "XL"],
+        "color": ["Black", "White", "Blue"],
+        "material": ["Polyester"],
+        "fit": "Regular Fit"
+      }
+    },
+    {
+      "name": "Adidas Originals Tee",
+      "categoryId": 2,
+      "subCategoryId": 3,
+      "childCategoryId": 4,
+      "price": 2499,
+      "brandId": 22,
+      "extraFields": {
+        "size": ["S", "M", "L"],
+        "color": ["Black", "White"],
+        "material": ["Cotton"],
+        "fit": "Slim Fit"
+      }
+    },
+    {
+      "name": "Levi's 511 Slim Jeans",
+      "categoryId": 2,
+      "subCategoryId": 3,
+      "childCategoryId": 5,
+      "price": 4999,
+      "brandId": 27,
+      "extraFields": {
+        "size": ["30", "32", "34"],
+        "color": ["Blue", "Black"],
+        "fit": "Slim",
+        "wash": "Dark Wash"
+      }
+    },
+    {
+      "name": "Zara Floral Dress",
+      "categoryId": 2,
+      "subCategoryId": 4,
+      "childCategoryId": 6,
+      "price": 3999,
+      "brandId": 25,
+      "extraFields": {
+        "size": ["S", "M", "L"],
+        "color": ["Floral", "Blue"],
+        "length": "Midi",
+        "occasion": "Casual"
+      }
+    },
+    {
+      "name": "Comfort Sofa",
+      "categoryId": 3,
+      "subCategoryId": 5,
+      "childCategoryId": 7,
+      "price": 25000,
+      "brandId": 39,
+      "extraFields": {
+        "material": ["Fabric"],
+        "seats": "3",
+        "color": ["Gray"],
+        "size": "Medium"
+      }
+    },
+    {
+      "name": "Royal Leather Sofa",
+      "categoryId": 3,
+      "subCategoryId": 5,
+      "childCategoryId": 7,
+      "price": 85000,
+      "brandId": 41,
+      "extraFields": {
+        "material": ["Leather"],
+        "seats": "5",
+        "color": ["Brown"],
+        "size": "Large"
+      }
+    },
+    {
+      "name": "Modern Queen Bed",
+      "categoryId": 3,
+      "subCategoryId": 6,
+      "childCategoryId": 8,
+      "price": 45000,
+      "brandId": 42,
+      "extraFields": {
+        "size": "Queen",
+        "material": ["Wood"],
+        "color": ["Walnut"],
+        "style": "Modern"
+      }
+    },
+    {
+      "name": "IKEA King Bed Frame",
+      "categoryId": 3,
+      "subCategoryId": 6,
+      "childCategoryId": 8,
+      "price": 35000,
+      "brandId": 39,
+      "extraFields": {
+        "size": "King",
+        "material": ["Wood"],
+        "color": ["White"],
+        "style": "Minimalist"
+      }
+    },
+    {
+      "name": "NordicTrack T Series",
+      "categoryId": 4,
+      "subCategoryId": 7,
+      "childCategoryId": 9,
+      "price": 89999,
+      "brandId": 49,
+      "extraFields": {
+        "motorPower": "2.5 HP",
+        "size": "Standard",
+        "color": ["Black"],
+        "foldable": "Yes"
+      }
+    },
+    {
+      "name": "Nike Premier Football",
+      "categoryId": 4,
+      "subCategoryId": 8,
+      "childCategoryId": 10,
+      "price": 2999,
+      "brandId": 21,
+      "extraFields": {
+        "size": "Size 5",
+        "color": ["White", "Black"],
+        "material": "Synthetic",
+        "type": "Match"
+      }
+    },
+    {
+      "name": "Prestige Deluxe Cookware",
+      "categoryId": 5,
+      "subCategoryId": 9,
+      "childCategoryId": 11,
+      "price": 8999,
+      "brandId": 60,
+      "extraFields": {
+        "material": ["Stainless Steel"],
+        "pieces": "7 Pieces",
+        "color": ["Silver"],
+        "size": "Medium"
+      }
+    },
+    {
+      "name": "OnePlus 12",
+      "categoryId": 1,
+      "subCategoryId": 2,
+      "childCategoryId": 2,
+      "price": 64999,
+      "brandId": 10,
+      "extraFields": {
+        "storage": "256GB",
+        "color": ["Black", "Green"],
+        "screenSize": "6.7\""
+      }
+    },
+    {
+      "name": "HP Pavilion 15",
+      "categoryId": 1,
+      "subCategoryId": 2,
+      "childCategoryId": 3,
+      "price": 65990,
+      "brandId": 16,
+      "extraFields": {
+        "processor": ["Intel i5"],
+        "ram": "8GB",
+        "color": ["Silver"],
+        "screenSize": "15\""
+      }
+    },
+    {
+      "name": "H&M Cotton T-Shirt",
+      "categoryId": 2,
+      "subCategoryId": 3,
+      "childCategoryId": 4,
+      "price": 799,
+      "brandId": 24,
+      "extraFields": {
+        "size": ["S", "M", "L", "XL"],
+        "color": ["White", "Gray", "Navy"],
+        "material": ["Cotton"],
+        "fit": "Regular Fit"
+      }
+    },
+    {
+      "name": "Wrangler Regular Jeans",
+      "categoryId": 2,
+      "subCategoryId": 3,
+      "childCategoryId": 5,
+      "price": 3499,
+      "brandId": 28,
+      "extraFields": {
+        "size": ["32", "34", "36"],
+        "color": ["Blue"],
+        "fit": "Regular",
+        "wash": "Medium Wash"
+      }
+    },
+    {
+      "name": "H&M Party Dress",
+      "categoryId": 2,
+      "subCategoryId": 4,
+      "childCategoryId": 6,
+      "price": 2999,
+      "brandId": 24,
+      "extraFields": {
+        "size": ["XS", "S", "M"],
+        "color": ["Black", "Red"],
+        "length": "Mini",
+        "occasion": "Party"
+      }
+    },
+    {
+      "name": "Urban Ladder Sectional Sofa",
+      "categoryId": 3,
+      "subCategoryId": 5,
+      "childCategoryId": 7,
+      "price": 65000,
+      "brandId": 45,
+      "extraFields": {
+        "material": ["Fabric", "Wood"],
+        "seats": "6",
+        "color": ["Blue"],
+        "size": "Extra Large"
+      }
+    },
+    {
+      "name": "Pottery Barn Double Bed",
+      "categoryId": 3,
+      "subCategoryId": 6,
+      "childCategoryId": 8,
+      "price": 55000,
+      "brandId": 43,
+      "extraFields": {
+        "size": "Double",
+        "material": ["Upholstered"],
+        "color": ["Gray"],
+        "style": "Contemporary"
+      }
+    },
+    {
+      "name": "Sole F80 Treadmill",
+      "categoryId": 4,
+      "subCategoryId": 7,
+      "childCategoryId": 9,
+      "price": 125000,
+      "brandId": 51,
+      "extraFields": {
+        "motorPower": "3.0 HP",
+        "size": "Large",
+        "color": ["Black", "Silver"],
+        "foldable": "Yes"
+      }
+    },
+    {
+      "name": "Adidas Brazuca Football",
+      "categoryId": 4,
+      "subCategoryId": 8,
+      "childCategoryId": 10,
+      "price": 3999,
+      "brandId": 22,
+      "extraFields": {
+        "size": "Size 5",
+        "color": ["White", "Blue", "Red"],
+        "material": "Synthetic",
+        "type": "Training"
+      }
+    },
+    {
+      "name": "Hawkins Non-stick Set",
+      "categoryId": 5,
+      "subCategoryId": 9,
+      "childCategoryId": 11,
+      "price": 5999,
+      "brandId": 61,
+      "extraFields": {
+        "material": ["Non-stick"],
+        "pieces": "5 Pieces",
+        "color": ["Black"],
+        "size": "Small"
+      }
+    }
+  ]
+}
